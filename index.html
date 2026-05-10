@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choupon - Camilan Instagrammable</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1551024601-bec78acc704b?w=1350');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .btn {
+            background-color: #ff477e;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        .etalase { padding: 50px 20px; text-align: center; background: #f9f9f9; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 20px auto;
+        }
+        .card { background: white; padding: 15px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .card img { width: 100%; border-radius: 8px; height: 200px; object-fit: cover; }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <h1>Choupon</h1>
+        <p>Camilan Instagrammable untuk Anda</p>
+        <a href="#produk" class="btn">Lihat Produk Kami</a>
+    </section>
+    <section id="produk" class="etalase">
+        <h2>Menu Favorit</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1559622314-f86c122357d1?w=500">
+                <h3>Choco Choupon</h3>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1559598467-f8b76c8155d0?w=500">
+                <h3>Vanilla Choupon</h3>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
+
